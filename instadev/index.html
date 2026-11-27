@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InstaDev</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="sidebar">
+        <h1 class="logo">InstaDev</h1>
+
+        <nav class="menu">
+            <a href="https://youtube.com" class="menu-item">
+                <span>⌂</span>
+                Início
+            </a>
+
+            <a href="#" class="menu-item">
+                <span>⌕</span>
+                Pesquisar
+            </a>
+
+            <a href="#" class="menu-item">
+                <span>◉</span>
+                Explorar
+            </a>
+
+            <a href="#" class="menu-item">
+                <span>✉</span>
+                Mensagens
+            </a>
+
+            <a href="#" class="menu-item">
+                <span>♡</span>
+                Notificações
+            </a>
+
+            <a href="#" class="menu-item" id="botaoAbrirModal">
+                <span>＋</span>
+                Criar
+            </a>
+
+            <a href="#" class="menu-item">
+                <span>○</span>
+                Perfil
+            </a>
+        </nav>
+    </nav>
+
+    <main class="content">
+        <section class="stories">
+            <div class="story">
+                <div class="story-border">
+                    <img src="http://github.com/gustavoroberto1.png">
+                </div>
+            </div>
+
+            <div class="story">
+                <div class="story-border">
+                    <img src="http://github.com/NycollasBelchior.png">
+                </div>
+            </div>
+        </section>
+
+        <section class="feed" id="feed">
+        </section>
+    </main>
+
+    <aside class="suggestions">
+        <div class="user">
+            <img src="https://github.com/gustavoroberto1.png" alt="Foto de perfil" />
+            <div>
+                <strong>gustavoroberto1</strong>
+                <span>Gustavo Souza</span>
+            </div>
+            <a href="#">Sair</a>
+        </div>
+
+        <div class="suggestion-title">
+            <strong>Sugestões para você</strong>
+            <a href="">Ver todos</a>
+        </div>
+
+        <div class="suggestion">
+            <img src="https://github.com/gustavoroberto1.png" />
+            <div>
+                <strong>pedrinhdasilva</strong>
+                <span>Sugestão para você</span>
+            </div>
+            <a href="#">Seguir</a>
+        </div>
+        <div class="suggestion">
+            <img src="https://github.com/gustavoroberto1.png" />
+            <div>
+                <strong>pedrinhdasilva</strong>
+                <span>Sugestão para você</span>
+            </div>
+            <a href="#">Seguir</a>
+        </div>
+        <div class="suggestion">
+            <img src="https://github.com/gustavoroberto1.png" />
+            <div>
+                <strong>pedrinhdasilva</strong>
+                <span>Sugestão para você</span>
+            </div>
+            <a href="#">Seguir</a>
+        </div>
+        <div class="suggestion">
+            <img src="https://github.com/Guustaavo.png" />
+            <div>
+                <strong>guustaavo</strong>
+                <span>Sugestão para você</span>
+            </div>
+            <a href="#">Seguir</a>
+        </div>
+        <div class="suggestion">
+            <img src="https://github.com/humbertomartins1710.png" />
+            <div>
+                <strong>doisberto</strong>
+                <span>Sugestão para você</span>
+            </div>
+            <a href="#">Seguir</a>
+        </div>
+
+    </aside>
+
+    <div class="modal hidden" id="modalPost">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Nova publicação</h2>
+                <button id="botaoFecharModal">X</button>
+            </div>
+
+            <div class="modal-body">
+                <label for="imgPost">URL da imagem</label>
+                <input type="text" id="imgPost" placeholder="https://..." />
+
+                <label for="legendPost">Legenda</label>
+                <textarea id="legendPost" placeholder="Digite a legenda..."></textarea>
+
+                <button class="botaoPublicar" id="botaoPublicar">Publicar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
